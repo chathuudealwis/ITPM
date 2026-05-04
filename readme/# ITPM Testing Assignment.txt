@@ -1,0 +1,16 @@
+# ITPM Testing Assignment
+
+## Description
+Automated testing of Singlish to Sinhala transliteration system using Playwright.
+
+## Tools Used
+- Python
+- Playwright
+- OpenPyXL
+
+## How to Run
+
+```bash
+pip install playwright openpyxl
+python -m playwright install
+python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator"
